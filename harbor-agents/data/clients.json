@@ -1,0 +1,310 @@
+{
+  "as_of": "2026-11-02",
+  "clients": [
+    {
+      "name": "Bayview Dental",
+      "contact": "Dr. Anita Patel",
+      "email": "anita.patel@bayview-dental.example",
+      "terms_days": 30,
+      "client_for_years": 6,
+      "late_of_last_12": 0,
+      "history": "good client, first time late",
+      "note": "opened a second clinic in September",
+      "invoices": [
+        {
+          "number": "INV-H-1042",
+          "amount": 1250.0,
+          "issued": "2026-09-28",
+          "due": "2026-10-28",
+          "status": "overdue",
+          "days_overdue": 5,
+          "last_chased": null
+        },
+        {
+          "number": "INV-H-1052",
+          "amount": 980.0,
+          "issued": "2026-10-13",
+          "due": "2026-11-12",
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "name": "Kestrel Landscaping",
+      "contact": "Owen Hale",
+      "email": "owen@kestrel-landscaping.example",
+      "terms_days": 14,
+      "client_for_years": 5,
+      "late_of_last_12": 3,
+      "history": "sometimes late",
+      "note": "",
+      "invoices": [
+        {
+          "number": "INV-H-1004",
+          "amount": 1120.0,
+          "issued": "2026-09-14",
+          "due": "2026-09-28",
+          "status": "overdue",
+          "days_overdue": 35,
+          "last_chased": "2026-10-23"
+        },
+        {
+          "number": "INV-H-1027",
+          "amount": 860.0,
+          "issued": "2026-10-01",
+          "due": "2026-10-15",
+          "status": "overdue",
+          "days_overdue": 18,
+          "last_chased": "2026-10-30"
+        },
+        {
+          "number": "INV-H-1031",
+          "amount": 1620.0,
+          "issued": "2026-10-13",
+          "due": "2026-10-27",
+          "status": "paid",
+          "paid_on": "2026-10-22"
+        },
+        {
+          "number": "INV-H-1048",
+          "amount": 540.0,
+          "issued": "2026-10-10",
+          "due": "2026-10-24",
+          "status": "overdue",
+          "days_overdue": 9,
+          "last_chased": null
+        }
+      ]
+    },
+    {
+      "name": "Marlowe & Finch Solicitors",
+      "contact": "James Finch",
+      "email": "j.finch@marlowe-finch.example",
+      "terms_days": 30,
+      "client_for_years": 9,
+      "late_of_last_12": 2,
+      "history": "sometimes late",
+      "note": "",
+      "invoices": [
+        {
+          "number": "INV-H-1015",
+          "amount": 2400.0,
+          "issued": "2026-09-22",
+          "due": "2026-10-22",
+          "status": "paid",
+          "paid_on": "2026-10-20"
+        },
+        {
+          "number": "INV-H-1029",
+          "amount": 1900.0,
+          "issued": "2026-09-18",
+          "due": "2026-10-18",
+          "status": "overdue",
+          "days_overdue": 15,
+          "last_chased": null
+        },
+        {
+          "number": "INV-H-1044",
+          "amount": 1900.0,
+          "issued": "2026-09-29",
+          "due": "2026-10-29",
+          "status": "overdue",
+          "days_overdue": 4,
+          "last_chased": null
+        }
+      ]
+    },
+    {
+      "name": "Northgate Cycles",
+      "contact": "Sam Okoye",
+      "email": "sam@northgate-cycles.example",
+      "terms_days": 30,
+      "client_for_years": 3,
+      "late_of_last_12": 9,
+      "history": "always late",
+      "note": "",
+      "invoices": [
+        {
+          "number": "INV-H-0987",
+          "amount": 2100.0,
+          "issued": "2026-07-31",
+          "due": "2026-08-30",
+          "status": "overdue",
+          "days_overdue": 64,
+          "last_chased": "2026-10-23"
+        },
+        {
+          "number": "INV-H-1011",
+          "amount": 940.0,
+          "issued": "2026-08-23",
+          "due": "2026-09-22",
+          "status": "overdue",
+          "days_overdue": 41,
+          "last_chased": "2026-10-23"
+        },
+        {
+          "number": "INV-H-1033",
+          "amount": 610.0,
+          "issued": "2026-09-21",
+          "due": "2026-10-21",
+          "status": "overdue",
+          "days_overdue": 12,
+          "last_chased": "2026-10-23"
+        }
+      ]
+    },
+    {
+      "name": "Olive Tree Cafe",
+      "contact": "Rosa Bianchi",
+      "email": "rosa@olivetree-cafe.example",
+      "terms_days": 14,
+      "client_for_years": 2,
+      "late_of_last_12": 5,
+      "history": "often late",
+      "note": "",
+      "invoices": [
+        {
+          "number": "INV-H-1023",
+          "amount": 240.0,
+          "issued": "2026-09-27",
+          "due": "2026-10-11",
+          "status": "overdue",
+          "days_overdue": 22,
+          "last_chased": "2026-10-23"
+        },
+        {
+          "number": "INV-H-1037",
+          "amount": 240.0,
+          "issued": "2026-10-09",
+          "due": "2026-10-23",
+          "status": "overdue",
+          "days_overdue": 10,
+          "last_chased": "2026-10-26"
+        },
+        {
+          "number": "INV-H-1050",
+          "amount": 240.0,
+          "issued": "2026-10-18",
+          "due": "2026-11-01",
+          "status": "overdue",
+          "days_overdue": 1,
+          "last_chased": null
+        }
+      ]
+    },
+    {
+      "name": "Pinecrest Property Management",
+      "contact": "Leo Hart",
+      "email": "leo.hart@pinecrest-pm.example",
+      "terms_days": 30,
+      "client_for_years": 7,
+      "late_of_last_12": 4,
+      "history": "sometimes late",
+      "note": "",
+      "invoices": [
+        {
+          "number": "INV-H-0992",
+          "amount": 2250.0,
+          "issued": "2026-07-24",
+          "due": "2026-08-23",
+          "status": "overdue",
+          "days_overdue": 71,
+          "last_chased": "2026-10-26"
+        },
+        {
+          "number": "INV-H-1019",
+          "amount": 1480.0,
+          "issued": "2026-09-07",
+          "due": "2026-10-07",
+          "status": "overdue",
+          "days_overdue": 26,
+          "last_chased": "2026-10-23"
+        },
+        {
+          "number": "INV-H-1021",
+          "amount": 1850.0,
+          "issued": "2026-09-26",
+          "due": "2026-10-26",
+          "status": "paid",
+          "paid_on": "2026-10-21"
+        },
+        {
+          "number": "INV-H-1046",
+          "amount": 720.0,
+          "issued": "2026-10-01",
+          "due": "2026-10-31",
+          "status": "overdue",
+          "days_overdue": 2,
+          "last_chased": null
+        }
+      ]
+    },
+    {
+      "name": "Riverside Yoga",
+      "contact": "Maya Lin",
+      "email": "maya@riverside-yoga.example",
+      "terms_days": 14,
+      "client_for_years": 4,
+      "late_of_last_12": 0,
+      "history": "good client, first time late",
+      "note": "new studio opened last month",
+      "invoices": [
+        {
+          "number": "INV-H-1039",
+          "amount": 1200.0,
+          "issued": "2026-10-13",
+          "due": "2026-10-27",
+          "status": "paid",
+          "paid_on": "2026-10-23"
+        },
+        {
+          "number": "INV-H-1051",
+          "amount": 380.0,
+          "issued": "2026-10-16",
+          "due": "2026-10-30",
+          "status": "overdue",
+          "days_overdue": 3,
+          "last_chased": null
+        }
+      ]
+    },
+    {
+      "name": "Summit Print Works",
+      "contact": "Gail Moreno",
+      "email": "gail@summit-print.example",
+      "terms_days": 30,
+      "client_for_years": 8,
+      "late_of_last_12": 4,
+      "history": "sometimes late",
+      "note": "",
+      "invoices": [
+        {
+          "number": "INV-H-1008",
+          "amount": 1350.0,
+          "issued": "2026-08-16",
+          "due": "2026-09-15",
+          "status": "overdue",
+          "days_overdue": 48,
+          "last_chased": null
+        },
+        {
+          "number": "INV-H-1035",
+          "amount": 2050.0,
+          "issued": "2026-09-24",
+          "due": "2026-10-24",
+          "status": "paid",
+          "paid_on": "2026-10-23"
+        },
+        {
+          "number": "INV-H-1047",
+          "amount": 430.0,
+          "issued": "2026-09-27",
+          "due": "2026-10-27",
+          "status": "overdue",
+          "days_overdue": 6,
+          "last_chased": null
+        }
+      ]
+    }
+  ]
+}

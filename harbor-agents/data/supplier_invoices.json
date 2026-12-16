@@ -1,0 +1,760 @@
+[
+  {
+    "number": "CW-5511",
+    "supplier": "Clearwater Office Supplies",
+    "invoice_date": "2026-10-28",
+    "due_date": "2026-11-27",
+    "lines": [
+      {
+        "description": "Stationery order - October",
+        "quantity": 1,
+        "unit_amount": 97.45,
+        "amount": 97.45
+      },
+      {
+        "description": "A4 copier paper, box",
+        "quantity": 2,
+        "unit_amount": 24.5,
+        "amount": 49.0
+      },
+      {
+        "description": "Archive boxes, pack of 10",
+        "quantity": 1,
+        "unit_amount": 21.0,
+        "amount": 21.0
+      }
+    ],
+    "subtotal": 167.45,
+    "tax": 16.75,
+    "total": 184.2,
+    "problem": null,
+    "file": "invoices/CW-5511.pdf",
+    "status": "received"
+  },
+  {
+    "number": "CW-5514",
+    "supplier": "Clearwater Office Supplies",
+    "invoice_date": "2026-10-26",
+    "due_date": "2026-11-25",
+    "lines": [
+      {
+        "description": "Stationery order - October",
+        "quantity": 1,
+        "unit_amount": 22.38,
+        "amount": 22.38
+      },
+      {
+        "description": "A4 copier paper, box",
+        "quantity": 1,
+        "unit_amount": 24.5,
+        "amount": 24.5
+      },
+      {
+        "description": "Ballpoint pens, box of 50",
+        "quantity": 1,
+        "unit_amount": 9.8,
+        "amount": 9.8
+      }
+    ],
+    "subtotal": 56.68,
+    "tax": 5.67,
+    "total": 62.35,
+    "problem": null,
+    "file": "invoices/CW-5514.pdf",
+    "status": "received"
+  },
+  {
+    "number": "CW-5516",
+    "supplier": "Clearwater Office Supplies",
+    "invoice_date": "2026-10-22",
+    "due_date": "2026-11-21",
+    "lines": [
+      {
+        "description": "Stationery order - October",
+        "quantity": 1,
+        "unit_amount": 143.42,
+        "amount": 143.42
+      },
+      {
+        "description": "Ballpoint pens, box of 50",
+        "quantity": 2,
+        "unit_amount": 9.8,
+        "amount": 19.6
+      },
+      {
+        "description": "Desk organiser",
+        "quantity": 2,
+        "unit_amount": 18.4,
+        "amount": 36.8
+      }
+    ],
+    "subtotal": 199.82,
+    "tax": 19.98,
+    "total": 219.8,
+    "problem": null,
+    "file": "invoices/CW-5516.pdf",
+    "status": "received"
+  },
+  {
+    "number": "CW-5518",
+    "supplier": "Clearwater Office Supplies",
+    "invoice_date": "2026-10-25",
+    "due_date": "2026-11-24",
+    "lines": [
+      {
+        "description": "Stationery order - October",
+        "quantity": 1,
+        "unit_amount": 50.68,
+        "amount": 50.68
+      },
+      {
+        "description": "Archive boxes, pack of 10",
+        "quantity": 2,
+        "unit_amount": 21.0,
+        "amount": 42.0
+      },
+      {
+        "description": "A4 copier paper, box",
+        "quantity": 1,
+        "unit_amount": 24.5,
+        "amount": 24.5
+      }
+    ],
+    "subtotal": 117.18,
+    "tax": 11.72,
+    "total": 128.9,
+    "problem": null,
+    "file": "invoices/CW-5518.pdf",
+    "status": "received"
+  },
+  {
+    "number": "CW-5520",
+    "supplier": "Clearwater Office Supplies",
+    "invoice_date": "2026-10-20",
+    "due_date": "2026-11-19",
+    "lines": [
+      {
+        "description": "Stationery order - October",
+        "quantity": 1,
+        "unit_amount": 598.93,
+        "amount": 598.93
+      },
+      {
+        "description": "Archive boxes, pack of 10",
+        "quantity": 2,
+        "unit_amount": 21.0,
+        "amount": 42.0
+      },
+      {
+        "description": "Desk organiser",
+        "quantity": 2,
+        "unit_amount": 18.4,
+        "amount": 36.8
+      }
+    ],
+    "subtotal": 677.73,
+    "tax": 67.77,
+    "total": 745.5,
+    "problem": null,
+    "file": "invoices/CW-5520.pdf",
+    "status": "received"
+  },
+  {
+    "number": "DP-3301",
+    "supplier": "Dockside Print & Paper",
+    "invoice_date": "2026-10-21",
+    "due_date": "2026-11-20",
+    "lines": [
+      {
+        "description": "Print job - client brochures",
+        "quantity": 1,
+        "unit_amount": 38.82,
+        "amount": 38.82
+      },
+      {
+        "description": "Window envelopes, 500",
+        "quantity": 2,
+        "unit_amount": 27.5,
+        "amount": 55.0
+      },
+      {
+        "description": "Letterhead, 500 sheets",
+        "quantity": 1,
+        "unit_amount": 38.0,
+        "amount": 38.0
+      }
+    ],
+    "subtotal": 131.82,
+    "tax": 13.18,
+    "total": 145.0,
+    "problem": null,
+    "file": "invoices/DP-3301.pdf",
+    "status": "received"
+  },
+  {
+    "number": "DP-3304",
+    "supplier": "Dockside Print & Paper",
+    "invoice_date": "2026-10-24",
+    "due_date": "2026-11-23",
+    "lines": [
+      {
+        "description": "Print job - client brochures",
+        "quantity": 1,
+        "unit_amount": 142.0,
+        "amount": 142.0
+      },
+      {
+        "description": "Client folders, 50",
+        "quantity": 1,
+        "unit_amount": 44.0,
+        "amount": 44.0
+      },
+      {
+        "description": "Business cards, 250",
+        "quantity": 2,
+        "unit_amount": 29.0,
+        "amount": 58.0
+      }
+    ],
+    "subtotal": 244.0,
+    "tax": 24.4,
+    "total": 268.4,
+    "problem": null,
+    "file": "invoices/DP-3304.pdf",
+    "status": "received"
+  },
+  {
+    "number": "DP-3307",
+    "supplier": "Dockside Print & Paper",
+    "invoice_date": "2026-10-28",
+    "due_date": "2026-11-27",
+    "lines": [
+      {
+        "description": "Print job - client brochures",
+        "quantity": 1,
+        "unit_amount": 42.55,
+        "amount": 42.55
+      },
+      {
+        "description": "Letterhead, 500 sheets",
+        "quantity": 1,
+        "unit_amount": 38.0,
+        "amount": 38.0
+      }
+    ],
+    "subtotal": 80.55,
+    "tax": 8.05,
+    "total": 88.6,
+    "problem": null,
+    "file": "invoices/DP-3307.pdf",
+    "status": "received"
+  },
+  {
+    "number": "DP-3309",
+    "supplier": "Dockside Print & Paper",
+    "invoice_date": "2026-10-28",
+    "due_date": "2026-11-27",
+    "lines": [
+      {
+        "description": "Print job - client brochures",
+        "quantity": 1,
+        "unit_amount": 120.91,
+        "amount": 120.91
+      },
+      {
+        "description": "Client folders, 50",
+        "quantity": 3,
+        "unit_amount": 44.0,
+        "amount": 132.0
+      },
+      {
+        "description": "Business cards, 250",
+        "quantity": 2,
+        "unit_amount": 29.0,
+        "amount": 58.0
+      }
+    ],
+    "subtotal": 310.91,
+    "tax": 31.09,
+    "total": 342.0,
+    "problem": null,
+    "file": "invoices/DP-3309.pdf",
+    "status": "received"
+  },
+  {
+    "number": "DP-3312",
+    "supplier": "Dockside Print & Paper",
+    "invoice_date": "2026-10-25",
+    "due_date": "2026-11-24",
+    "lines": [
+      {
+        "description": "Print job - client brochures",
+        "quantity": 1,
+        "unit_amount": 88.73,
+        "amount": 88.73
+      },
+      {
+        "description": "Client folders, 50",
+        "quantity": 1,
+        "unit_amount": 44.0,
+        "amount": 44.0
+      },
+      {
+        "description": "Window envelopes, 500",
+        "quantity": 1,
+        "unit_amount": 27.5,
+        "amount": 27.5
+      }
+    ],
+    "subtotal": 160.23,
+    "tax": 16.02,
+    "total": 176.25,
+    "problem": null,
+    "file": "invoices/DP-3312.pdf",
+    "status": "received"
+  },
+  {
+    "number": "MIT-1072",
+    "supplier": "Meridian IT Services",
+    "invoice_date": "2026-10-20",
+    "due_date": "2026-11-19",
+    "lines": [
+      {
+        "description": "Managed backup - October",
+        "quantity": 1,
+        "unit_amount": 180.0,
+        "amount": 180.0
+      },
+      {
+        "description": "Remote support hours",
+        "quantity": 3,
+        "unit_amount": 55.0,
+        "amount": 165.0
+      },
+      {
+        "description": "Domain renewal",
+        "quantity": 1,
+        "unit_amount": 30.0,
+        "amount": 30.0
+      }
+    ],
+    "subtotal": 375.0,
+    "tax": 37.0,
+    "total": 412.0,
+    "problem": null,
+    "file": "invoices/MIT-1072.pdf",
+    "status": "received"
+  },
+  {
+    "number": "MIT-1075",
+    "supplier": "Meridian IT Services",
+    "invoice_date": "2026-10-28",
+    "due_date": "2026-11-27",
+    "lines": [
+      {
+        "description": "Project work - October",
+        "quantity": 1,
+        "unit_amount": 160.0,
+        "amount": 160.0
+      },
+      {
+        "description": "Remote support hours",
+        "quantity": 1,
+        "unit_amount": 55.0,
+        "amount": 55.0
+      }
+    ],
+    "subtotal": 215.0,
+    "tax": 21.5,
+    "total": 236.5,
+    "problem": null,
+    "file": "invoices/MIT-1075.pdf",
+    "status": "received"
+  },
+  {
+    "number": "MIT-1079",
+    "supplier": "Meridian IT Services",
+    "invoice_date": "2026-10-27",
+    "due_date": "2026-11-26",
+    "lines": [
+      {
+        "description": "Project work - October",
+        "quantity": 1,
+        "unit_amount": 1318.41,
+        "amount": 1318.41
+      },
+      {
+        "description": "Managed backup - October",
+        "quantity": 2,
+        "unit_amount": 180.0,
+        "amount": 360.0
+      },
+      {
+        "description": "Microsoft 365 licences",
+        "quantity": 1,
+        "unit_amount": 12.5,
+        "amount": 12.5
+      }
+    ],
+    "subtotal": 1690.91,
+    "tax": 169.09,
+    "total": 1860.0,
+    "problem": null,
+    "file": "invoices/MIT-1079.pdf",
+    "status": "received"
+  },
+  {
+    "number": "MIT-1083",
+    "supplier": "Meridian IT Services",
+    "invoice_date": "2026-10-26",
+    "due_date": "2026-11-25",
+    "lines": [
+      {
+        "description": "Project work - October",
+        "quantity": 1,
+        "unit_amount": 248.64,
+        "amount": 248.64
+      },
+      {
+        "description": "Remote support hours",
+        "quantity": 3,
+        "unit_amount": 55.0,
+        "amount": 165.0
+      }
+    ],
+    "subtotal": 413.64,
+    "tax": 41.36,
+    "total": 455.0,
+    "problem": null,
+    "file": "invoices/MIT-1083.pdf",
+    "status": "received"
+  },
+  {
+    "number": "MIT-1088",
+    "supplier": "Meridian IT Services",
+    "invoice_date": "2026-10-26",
+    "due_date": "2026-11-25",
+    "lines": [
+      {
+        "description": "Laptop setup",
+        "quantity": 4,
+        "unit_amount": 120.0,
+        "amount": 480.0
+      },
+      {
+        "description": "Remote support hours",
+        "quantity": 6,
+        "unit_amount": 60.0,
+        "amount": 360.0
+      },
+      {
+        "description": "Network audit",
+        "quantity": 1,
+        "unit_amount": 400.0,
+        "amount": 400.0
+      }
+    ],
+    "subtotal": 1240.0,
+    "tax": 0.0,
+    "total": 1420.0,
+    "problem": "lines do not add up",
+    "file": "invoices/MIT-1088.pdf",
+    "status": "received"
+  },
+  {
+    "number": "NW-2224",
+    "supplier": "Northwind Cleaning Co",
+    "invoice_date": "2026-10-26",
+    "due_date": "2026-11-09",
+    "lines": [
+      {
+        "description": "Office cleaning - October",
+        "quantity": 1,
+        "unit_amount": 77.27,
+        "amount": 77.27
+      },
+      {
+        "description": "Carpet clean",
+        "quantity": 1,
+        "unit_amount": 50.0,
+        "amount": 50.0
+      }
+    ],
+    "subtotal": 127.27,
+    "tax": 12.73,
+    "total": 140.0,
+    "problem": null,
+    "file": "invoices/NW-2224.pdf",
+    "status": "received"
+  },
+  {
+    "number": "NW-2227",
+    "supplier": "Northwind Cleaning Co",
+    "invoice_date": "2026-10-23",
+    "due_date": "2026-11-06",
+    "lines": [
+      {
+        "description": "Office cleaning - October",
+        "quantity": 1,
+        "unit_amount": 77.27,
+        "amount": 77.27
+      },
+      {
+        "description": "Carpet clean",
+        "quantity": 1,
+        "unit_amount": 50.0,
+        "amount": 50.0
+      }
+    ],
+    "subtotal": 127.27,
+    "tax": 12.73,
+    "total": 140.0,
+    "problem": null,
+    "file": "invoices/NW-2227.pdf",
+    "status": "received"
+  },
+  {
+    "number": "NW-2229",
+    "supplier": "Northwind Cleaning Co",
+    "invoice_date": "2026-10-22",
+    "due_date": "2026-11-05",
+    "lines": [
+      {
+        "description": "Office cleaning - October",
+        "quantity": 1,
+        "unit_amount": 86.36,
+        "amount": 86.36
+      }
+    ],
+    "subtotal": 86.36,
+    "tax": 8.64,
+    "total": 95.0,
+    "problem": null,
+    "file": "invoices/NW-2229.pdf",
+    "status": "received"
+  },
+  {
+    "number": "NW-2231",
+    "supplier": "Northwind Cleaning Co",
+    "invoice_date": "2026-10-21",
+    "due_date": "2026-11-04",
+    "lines": [
+      {
+        "description": "Office cleaning - October",
+        "quantity": 1,
+        "unit_amount": 109.55,
+        "amount": 109.55
+      },
+      {
+        "description": "Carpet clean",
+        "quantity": 2,
+        "unit_amount": 50.0,
+        "amount": 100.0
+      },
+      {
+        "description": "Window cleaning",
+        "quantity": 1,
+        "unit_amount": 45.0,
+        "amount": 45.0
+      }
+    ],
+    "subtotal": 254.55,
+    "tax": 25.45,
+    "total": 280.0,
+    "problem": "duplicate number",
+    "file": "invoices/NW-2231.pdf",
+    "status": "received"
+  },
+  {
+    "number": "NW-2235",
+    "supplier": "Northwind Cleaning Co",
+    "invoice_date": "2026-10-24",
+    "due_date": "2026-11-07",
+    "lines": [
+      {
+        "description": "Office cleaning - October",
+        "quantity": 1,
+        "unit_amount": 94.55,
+        "amount": 94.55
+      },
+      {
+        "description": "Office cleaning - weekly",
+        "quantity": 1,
+        "unit_amount": 70.0,
+        "amount": 70.0
+      },
+      {
+        "description": "Window cleaning",
+        "quantity": 2,
+        "unit_amount": 45.0,
+        "amount": 90.0
+      }
+    ],
+    "subtotal": 254.55,
+    "tax": 25.45,
+    "total": 280.0,
+    "problem": null,
+    "file": "invoices/NW-2235.pdf",
+    "status": "received"
+  },
+  {
+    "number": "TC-0409",
+    "supplier": "Tidewater Courier",
+    "invoice_date": "2026-10-26",
+    "due_date": "2026-11-09",
+    "lines": [
+      {
+        "description": "Courier runs - October",
+        "quantity": 1,
+        "unit_amount": 16.61,
+        "amount": 16.61
+      },
+      {
+        "description": "Signed-for delivery",
+        "quantity": 2,
+        "unit_amount": 6.2,
+        "amount": 12.4
+      },
+      {
+        "description": "Next-day document pouch",
+        "quantity": 1,
+        "unit_amount": 9.9,
+        "amount": 9.9
+      }
+    ],
+    "subtotal": 38.91,
+    "tax": 3.89,
+    "total": 42.8,
+    "problem": null,
+    "file": "invoices/TC-0409.pdf",
+    "status": "received"
+  },
+  {
+    "number": "TC-0411",
+    "supplier": "Tidewater Courier",
+    "invoice_date": "2026-10-19",
+    "due_date": "2026-11-02",
+    "lines": [
+      {
+        "description": "Courier runs - October",
+        "quantity": 1,
+        "unit_amount": 35.36,
+        "amount": 35.36
+      },
+      {
+        "description": "Next-day document pouch",
+        "quantity": 2,
+        "unit_amount": 9.9,
+        "amount": 19.8
+      },
+      {
+        "description": "Signed-for delivery",
+        "quantity": 1,
+        "unit_amount": 6.2,
+        "amount": 6.2
+      }
+    ],
+    "subtotal": 61.36,
+    "tax": 6.14,
+    "total": 67.5,
+    "problem": null,
+    "file": "invoices/TC-0411.pdf",
+    "status": "received"
+  },
+  {
+    "number": "TC-0414",
+    "supplier": "Tidewater Courier",
+    "invoice_date": "2026-10-26",
+    "due_date": "2026-11-09",
+    "lines": [
+      {
+        "description": "Courier runs - October",
+        "quantity": 1,
+        "unit_amount": 13.06,
+        "amount": 13.06
+      },
+      {
+        "description": "Signed-for delivery",
+        "quantity": 2,
+        "unit_amount": 6.2,
+        "amount": 12.4
+      },
+      {
+        "description": "Next-day document pouch",
+        "quantity": 1,
+        "unit_amount": 9.9,
+        "amount": 9.9
+      }
+    ],
+    "subtotal": 35.36,
+    "tax": 3.54,
+    "total": 38.9,
+    "problem": null,
+    "file": "invoices/TC-0414.pdf",
+    "status": "received"
+  },
+  {
+    "number": "TC-0417",
+    "supplier": "Tidewater Courier",
+    "invoice_date": "2026-10-25",
+    "due_date": "2026-11-08",
+    "lines": [
+      {
+        "description": "Courier runs - October",
+        "quantity": 1,
+        "unit_amount": 60.6,
+        "amount": 60.6
+      },
+      {
+        "description": "Signed-for delivery",
+        "quantity": 1,
+        "unit_amount": 6.2,
+        "amount": 6.2
+      },
+      {
+        "description": "Next-day document pouch",
+        "quantity": 3,
+        "unit_amount": 9.9,
+        "amount": 29.7
+      }
+    ],
+    "subtotal": 96.5,
+    "tax": null,
+    "total": 96.5,
+    "problem": "missing tax",
+    "file": "invoices/TC-0417.pdf",
+    "status": "received"
+  },
+  {
+    "number": "TC-0420",
+    "supplier": "Tidewater Courier",
+    "invoice_date": "2026-10-23",
+    "due_date": "2026-11-06",
+    "lines": [
+      {
+        "description": "Courier runs - October",
+        "quantity": 1,
+        "unit_amount": 33.17,
+        "amount": 33.17
+      },
+      {
+        "description": "Next-day document pouch",
+        "quantity": 1,
+        "unit_amount": 9.9,
+        "amount": 9.9
+      },
+      {
+        "description": "Signed-for delivery",
+        "quantity": 1,
+        "unit_amount": 6.2,
+        "amount": 6.2
+      }
+    ],
+    "subtotal": 49.27,
+    "tax": 4.93,
+    "total": 54.2,
+    "problem": null,
+    "file": "invoices/TC-0420.pdf",
+    "status": "received"
+  }
+]

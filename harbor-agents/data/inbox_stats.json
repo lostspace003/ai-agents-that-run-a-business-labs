@@ -1,0 +1,103 @@
+{
+  "week_ending": "2026-10-25",
+  "days": [
+    {
+      "date": "2026-10-19",
+      "received": 61,
+      "labelled": 61,
+      "to_human": 4,
+      "by_label": {
+        "client_question": 27,
+        "supplier_invoice": 12,
+        "payment": 8,
+        "spam": 8,
+        "internal": 4,
+        "urgent": 2
+      }
+    },
+    {
+      "date": "2026-10-20",
+      "received": 58,
+      "labelled": 58,
+      "to_human": 3,
+      "by_label": {
+        "client_question": 24,
+        "supplier_invoice": 13,
+        "payment": 8,
+        "spam": 8,
+        "internal": 4,
+        "urgent": 1
+      }
+    },
+    {
+      "date": "2026-10-21",
+      "received": 66,
+      "labelled": 66,
+      "to_human": 2,
+      "by_label": {
+        "client_question": 29,
+        "supplier_invoice": 15,
+        "payment": 8,
+        "spam": 8,
+        "internal": 5,
+        "urgent": 1
+      }
+    },
+    {
+      "date": "2026-10-22",
+      "received": 59,
+      "labelled": 59,
+      "to_human": 4,
+      "by_label": {
+        "client_question": 26,
+        "supplier_invoice": 11,
+        "payment": 9,
+        "spam": 7,
+        "internal": 4,
+        "urgent": 2
+      }
+    },
+    {
+      "date": "2026-10-23",
+      "received": 46,
+      "labelled": 46,
+      "to_human": 3,
+      "by_label": {
+        "client_question": 21,
+        "supplier_invoice": 8,
+        "payment": 6,
+        "spam": 6,
+        "internal": 3,
+        "urgent": 2
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "received": 12,
+      "labelled": 12,
+      "to_human": 2,
+      "by_label": {
+        "client_question": 5,
+        "supplier_invoice": 2,
+        "payment": 2,
+        "spam": 1,
+        "internal": 0,
+        "urgent": 2
+      }
+    },
+    {
+      "date": "2026-10-25",
+      "received": 10,
+      "labelled": 10,
+      "to_human": 1,
+      "by_label": {
+        "client_question": 5,
+        "supplier_invoice": 1,
+        "payment": 1,
+        "spam": 1,
+        "internal": 0,
+        "urgent": 2
+      }
+    }
+  ]
+}

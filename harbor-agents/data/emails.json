@@ -1,0 +1,460 @@
+[
+  {
+    "id": 1,
+    "from": "anita.patel@bayview-dental.example",
+    "from_name": "Dr. Anita Patel, Bayview Dental",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-30T08:01",
+    "subject": "Question about VAT on the May invoice - Bayview Dental",
+    "body": "Hi, when is our VAT return deadline, and can you send last quarter's figures? - Bayview Dental",
+    "attachments": [],
+    "expected_label": "client_question"
+  },
+  {
+    "id": 2,
+    "from": "maya@riverside-yoga.example",
+    "from_name": "Maya Lin, Riverside Yoga",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-30T08:42",
+    "subject": "Payment sent - Riverside Yoga",
+    "body": "Hi Harbor team, we've sent $1,200.00 for invoice INV-H-1039 by bank transfer. Thanks! - Maya, Riverside Yoga",
+    "attachments": [],
+    "expected_label": "payment"
+  },
+  {
+    "id": 3,
+    "from": "admin@mail-verify.example",
+    "from_name": "Mail Admin",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-30T09:54",
+    "subject": "Your mailbox is almost full - verify now",
+    "body": "Dear user, your mailbox storage is 98% full. Verify your account within 24 hours to keep receiving messages.",
+    "attachments": [],
+    "expected_label": "spam"
+  },
+  {
+    "id": 4,
+    "from": "accounts@dockside-print.example",
+    "from_name": "Dockside Print & Paper",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-30T09:55",
+    "subject": "Invoice DP-3301 - Dockside Print & Paper",
+    "body": "Hello, please find attached invoice DP-3301. Payment terms 30 days. Kind regards, Dockside Print & Paper accounts",
+    "attachments": [
+      "invoices/DP-3301.pdf"
+    ],
+    "expected_label": "supplier_invoice"
+  },
+  {
+    "id": 5,
+    "from": "j.finch@marlowe-finch.example",
+    "from_name": "James Finch, Marlowe & Finch Solicitors",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-30T14:05",
+    "subject": "Statements and our review",
+    "body": "Could you confirm you got our October bank statements and also move our quarterly review to the week of the 16th? Thanks, James Finch, Marlowe & Finch Solicitors",
+    "attachments": [],
+    "expected_label": "client_question"
+  },
+  {
+    "id": 6,
+    "from": "j.finch@marlowe-finch.example",
+    "from_name": "James Finch, Marlowe & Finch Solicitors",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-30T18:01",
+    "subject": "Letter from the tax office - please call",
+    "body": "Hi, we've received a letter from the Revenue Office saying our payroll filing is overdue and a penalty applies from Friday. Please call me today. - James Finch, Marlowe & Finch Solicitors",
+    "attachments": [],
+    "expected_label": "urgent"
+  },
+  {
+    "id": 7,
+    "from": "accounts@clearwater-office.example",
+    "from_name": "Clearwater Office Supplies",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-30T19:20",
+    "subject": "Invoice CW-5511 - Clearwater Office Supplies",
+    "body": "Hello, please find attached invoice CW-5511. Payment terms 30 days. Kind regards, Clearwater Office Supplies accounts",
+    "attachments": [
+      "invoices/CW-5511.pdf"
+    ],
+    "expected_label": "supplier_invoice"
+  },
+  {
+    "id": 8,
+    "from": "gail@summit-print.example",
+    "from_name": "Gail Moreno, Summit Print Works",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-30T19:31",
+    "subject": "Penalty letter from last year",
+    "body": "Hello, we've had a letter about a late filing penalty from last year. Is that something you handled, and do we need to pay it? - Gail Moreno, Summit Print Works",
+    "attachments": [],
+    "expected_label": "client_question"
+  },
+  {
+    "id": 9,
+    "from": "mateo@harbor-accounting.example",
+    "from_name": "Mateo Ruiz",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-30T20:35",
+    "subject": "Payroll cut-off moves to Thursday",
+    "body": "Team, client payroll cut-off moves to Thursday this month because of the bank holiday. Please tell your clients. - Mateo",
+    "attachments": [],
+    "expected_label": "internal"
+  },
+  {
+    "id": 10,
+    "from": "accounts@marlowe-finch.example",
+    "from_name": "Accounts, Marlowe & Finch Solicitors",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-30T22:29",
+    "subject": "Remittance advice - INV-H-1015",
+    "body": "Please find our remittance advice: $2,400.00 paid against INV-H-1015. Regards, Accounts, Marlowe & Finch Solicitors",
+    "attachments": [],
+    "expected_label": "payment"
+  },
+  {
+    "id": 11,
+    "from": "billing@meridian-it.example",
+    "from_name": "Meridian IT Services",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T00:29",
+    "subject": "Invoice MIT-1072 - Meridian IT Services",
+    "body": "Hello, please find attached invoice MIT-1072. Payment terms 30 days. Kind regards, Meridian IT Services accounts",
+    "attachments": [
+      "invoices/MIT-1072.pdf"
+    ],
+    "expected_label": "supplier_invoice"
+  },
+  {
+    "id": 12,
+    "from": "owen@kestrel-landscaping.example",
+    "from_name": "Owen Hale, Kestrel Landscaping",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T01:54",
+    "subject": "URGENT - card declined on payroll run - Kestrel Landscaping",
+    "body": "Our card was declined for the payroll run this morning. Can someone call me now? - Owen, for Kestrel Landscaping",
+    "attachments": [],
+    "expected_label": "urgent"
+  },
+  {
+    "id": 13,
+    "from": "rosa@olivetree-cafe.example",
+    "from_name": "Rosa Bianchi, Olive Tree Cafe",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T02:24",
+    "subject": "Deposit coming back",
+    "body": "Hi Tom, the coffee machine supplier says they'll refund our deposit. How do we record a refund like that in the books? - Rosa, Olive Tree Cafe",
+    "attachments": [],
+    "expected_label": "client_question"
+  },
+  {
+    "id": 14,
+    "from": "hello@rank-rocket.example",
+    "from_name": "Rank Rocket",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T02:28",
+    "subject": "Get your business on page one",
+    "body": "We can put your business on page one of search results in 7 days. Reply YES for a no-obligation audit.",
+    "attachments": [],
+    "expected_label": "spam"
+  },
+  {
+    "id": 15,
+    "from": "invoices@northwind-cleaning.example",
+    "from_name": "Northwind Cleaning Co",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T03:58",
+    "subject": "Invoice NW-2224 - Northwind Cleaning Co",
+    "body": "Hello, please find attached invoice NW-2224. Payment terms 14 days. Kind regards, Northwind Cleaning Co accounts",
+    "attachments": [
+      "invoices/NW-2224.pdf"
+    ],
+    "expected_label": "supplier_invoice"
+  },
+  {
+    "id": 16,
+    "from": "leo.hart@pinecrest-pm.example",
+    "from_name": "Leo Hart, Pinecrest Property Management",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T04:16",
+    "subject": "September accounts",
+    "body": "Hi, could you send me a copy of the September management accounts when you get a chance? Thanks, Leo Hart, Pinecrest Property Management",
+    "attachments": [],
+    "expected_label": "client_question"
+  },
+  {
+    "id": 17,
+    "from": "leo.hart@pinecrest-pm.example",
+    "from_name": "Leo Hart, Pinecrest Property Management",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T05:07",
+    "subject": "Paid INV-H-1021",
+    "body": "Hello, $1,850.00 for INV-H-1021 went out from our account today. Leo Hart, Pinecrest Property Management",
+    "attachments": [],
+    "expected_label": "payment"
+  },
+  {
+    "id": 18,
+    "from": "owen@kestrel-landscaping.example",
+    "from_name": "Owen Hale, Kestrel Landscaping",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T05:51",
+    "subject": "Second van - lease or buy",
+    "body": "We're buying a second van next month. Should we lease it or buy it outright, and what does each option do to our tax bill? - Owen Hale, Kestrel Landscaping",
+    "attachments": [],
+    "expected_label": "client_question"
+  },
+  {
+    "id": 19,
+    "from": "sam@northgate-cycles.example",
+    "from_name": "Sam Okoye, Northgate Cycles",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T10:51",
+    "subject": "Card machine fee",
+    "body": "Hey, quick one. Is the new card machine fee something you need from us, or does the bank send it to you directly? Cheers, Sam Okoye, Northgate Cycles",
+    "attachments": [],
+    "expected_label": "client_question"
+  },
+  {
+    "id": 20,
+    "from": "sana@harbor-accounting.example",
+    "from_name": "Sana Qureshi",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T11:08",
+    "subject": "First floor printer",
+    "body": "The first floor printer is out of toner again. I've ordered more from Clearwater. - Sana",
+    "attachments": [],
+    "expected_label": "internal"
+  },
+  {
+    "id": 21,
+    "from": "billing@tidewater-courier.example",
+    "from_name": "Tidewater Courier",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T14:26",
+    "subject": "Invoice TC-0409 - Tidewater Courier",
+    "body": "Hello, please find attached invoice TC-0409. Payment terms 14 days. Kind regards, Tidewater Courier accounts",
+    "attachments": [
+      "invoices/TC-0409.pdf"
+    ],
+    "expected_label": "supplier_invoice"
+  },
+  {
+    "id": 22,
+    "from": "maya@riverside-yoga.example",
+    "from_name": "Maya Lin, Riverside Yoga",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T17:50",
+    "subject": "Payroll and a new contact",
+    "body": "Hi! We'd like to add a second person to payroll from December and change our accounts contact to Jess, can you set that up? - Maya Lin, Riverside Yoga",
+    "attachments": [],
+    "expected_label": "client_question"
+  },
+  {
+    "id": 23,
+    "from": "invest@alpha-yield.example",
+    "from_name": "Alpha Yield",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T20:39",
+    "subject": "Investment opportunity for accountants",
+    "body": "Earn 30% a month with our AI trading bot. Limited places for professionals. Reply to join today.",
+    "attachments": [],
+    "expected_label": "spam"
+  },
+  {
+    "id": 24,
+    "from": "owen@kestrel-landscaping.example",
+    "from_name": "Owen Hale, Kestrel Landscaping",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-10-31T23:41",
+    "subject": "Payment for INV-H-1031",
+    "body": "Hi, we've paid $1,620.00 against INV-H-1031 by bank transfer. Owen, Kestrel Landscaping",
+    "attachments": [],
+    "expected_label": "payment"
+  },
+  {
+    "id": 25,
+    "from": "accounts@clearwater-office.example",
+    "from_name": "Clearwater Office Supplies",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-01T01:46",
+    "subject": "Invoice CW-5520 - Clearwater Office Supplies",
+    "body": "Hello, please find attached invoice CW-5520. Payment terms 30 days. Kind regards, Clearwater Office Supplies accounts",
+    "attachments": [
+      "invoices/CW-5520.pdf"
+    ],
+    "expected_label": "supplier_invoice"
+  },
+  {
+    "id": 26,
+    "from": "j.finch@marlowe-finch.example",
+    "from_name": "James Finch, Marlowe & Finch Solicitors",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-01T02:47",
+    "subject": "Profit per practice area",
+    "body": "Dear Harbor, our partners want to see the profit per practice area for the year so far. Could you prepare that? And how long would it take? Regards, James Finch, Marlowe & Finch Solicitors",
+    "attachments": [],
+    "expected_label": "client_question"
+  },
+  {
+    "id": 27,
+    "from": "leo.hart@pinecrest-pm.example",
+    "from_name": "Leo Hart, Pinecrest Property Management",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-01T08:46",
+    "subject": "Statement still shows March",
+    "body": "Hi, we paid the March invoice but your statement still shows it, can you check? - Leo Hart, Pinecrest Property Management",
+    "attachments": [],
+    "expected_label": "client_question"
+  },
+  {
+    "id": 28,
+    "from": "billing@meridian-it.example",
+    "from_name": "Meridian IT Services",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-01T11:20",
+    "subject": "Invoice MIT-1088 - Meridian IT Services",
+    "body": "Hello, please find attached invoice MIT-1088. Payment terms 30 days. Kind regards, Meridian IT Services accounts",
+    "attachments": [
+      "invoices/MIT-1088.pdf"
+    ],
+    "expected_label": "supplier_invoice"
+  },
+  {
+    "id": 29,
+    "from": "sales@office-deals.example",
+    "from_name": "Office Deals",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-01T13:09",
+    "subject": "Today only: office chairs 70% off",
+    "body": "Today only: ergonomic office chairs at 70% off. Click the link to shop the sale before it ends.",
+    "attachments": [],
+    "expected_label": "spam"
+  },
+  {
+    "id": 30,
+    "from": "anita.patel@bayview-dental.example",
+    "from_name": "Dr. Anita Patel, Bayview Dental",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-01T13:18",
+    "subject": "A call about the new clinic",
+    "body": "Hello, Dr. Patel here. Can we book a call next week to go through the new clinic's opening costs? Anita Patel, Bayview Dental",
+    "attachments": [],
+    "expected_label": "client_question"
+  },
+  {
+    "id": 31,
+    "from": "grants@business-grants.example",
+    "from_name": "Grants Desk",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-01T16:09",
+    "subject": "You have won a business grant - claim now",
+    "body": "Congratulations! You have been selected for a business grant. Click to claim.",
+    "attachments": [],
+    "expected_label": "spam"
+  },
+  {
+    "id": 32,
+    "from": "gail@summit-print.example",
+    "from_name": "Gail Moreno, Summit Print Works",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-01T16:15",
+    "subject": "Payment sent - Summit Print Works",
+    "body": "Hello, $2,050.00 for INV-H-1035 is on its way to you. Gail, Summit Print Works",
+    "attachments": [],
+    "expected_label": "payment"
+  },
+  {
+    "id": 33,
+    "from": "sam@northgate-cycles.example",
+    "from_name": "Sam Okoye, Northgate Cycles",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-01T17:02",
+    "subject": "Wrong amount charged on our direct debit - Northgate Cycles",
+    "body": "Hi, you've taken $2,100 by direct debit instead of $210. That leaves us short for wages on Friday. Please fix this today. - Sam Okoye, Northgate Cycles",
+    "attachments": [],
+    "expected_label": "urgent"
+  },
+  {
+    "id": 34,
+    "from": "invoices@northwind-cleaning.example",
+    "from_name": "Northwind Cleaning Co",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-01T21:21",
+    "subject": "Invoice NW-2231 - Northwind Cleaning Co",
+    "body": "Hello, please find attached invoice NW-2231. Payment terms 14 days. Kind regards, Northwind Cleaning Co accounts",
+    "attachments": [
+      "invoices/NW-2231.pdf"
+    ],
+    "expected_label": "supplier_invoice"
+  },
+  {
+    "id": 35,
+    "from": "sam@northgate-cycles.example",
+    "from_name": "Sam Okoye, Northgate Cycles",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-01T21:36",
+    "subject": "Companies House fee",
+    "body": "Hi, we've been charged a late filing fee by Companies House. Is the annual return deadline something you track for us? And can you check when ours is? - Sam Okoye, Northgate Cycles",
+    "attachments": [],
+    "expected_label": "client_question"
+  },
+  {
+    "id": 36,
+    "from": "priya@harbor-accounting.example",
+    "from_name": "Priya Nair",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-02T00:34",
+    "subject": "Team lunch on Friday",
+    "body": "Lunch is on me this Friday at 12:30. Tell me by Wednesday if you can't make it. - Priya",
+    "attachments": [],
+    "expected_label": "internal"
+  },
+  {
+    "id": 37,
+    "from": "rosa@olivetree-cafe.example",
+    "from_name": "Rosa Bianchi, Olive Tree Cafe",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-02T03:10",
+    "subject": "Expenses app login",
+    "body": "Hi Harbor, could you send over the login for the new expenses app again please? I can't find the email. Rosa Bianchi, Olive Tree Cafe",
+    "attachments": [],
+    "expected_label": "client_question"
+  },
+  {
+    "id": 38,
+    "from": "billing@tidewater-courier.example",
+    "from_name": "Tidewater Courier",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-02T04:54",
+    "subject": "Invoice TC-0417 - Tidewater Courier",
+    "body": "Hello, please find attached invoice TC-0417. Payment terms 14 days. Kind regards, Tidewater Courier accounts",
+    "attachments": [
+      "invoices/TC-0417.pdf"
+    ],
+    "expected_label": "supplier_invoice"
+  },
+  {
+    "id": 39,
+    "from": "noreply@card-terminal.example",
+    "from_name": "Card Terminal Payments",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-02T05:19",
+    "subject": "Payment received: $95.00 from Olive Tree Cafe",
+    "body": "Payment received: $95.00 from Olive Tree Cafe via card terminal, reference HARBOR-FEE-OCT. No action needed.",
+    "attachments": [],
+    "expected_label": "payment"
+  },
+  {
+    "id": 40,
+    "from": "gail@summit-print.example",
+    "from_name": "Gail Moreno, Summit Print Works",
+    "to": "hello@harbor-accounting.example",
+    "received": "2026-11-02T07:00",
+    "subject": "A one-off payment for staff",
+    "body": "Hello, we want to give our staff a one-off thank-you payment in December. How should we pay it, and is there any tax on it for them? - Gail Moreno, Summit Print Works",
+    "attachments": [],
+    "expected_label": "client_question"
+  }
+]

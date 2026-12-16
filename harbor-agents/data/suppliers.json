@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Clearwater Office Supplies",
+    "code": "CW",
+    "email": "accounts@clearwater-office.example",
+    "terms_days": 30,
+    "address": "14 Quay Street, Harbor Town",
+    "paid": [
+      {
+        "number": "CW-5503",
+        "total": 96.4,
+        "status": "paid",
+        "paid_on": "2026-10-09"
+      }
+    ]
+  },
+  {
+    "name": "Dockside Print & Paper",
+    "code": "DP",
+    "email": "accounts@dockside-print.example",
+    "terms_days": 30,
+    "address": "3 Dock Road, Harbor Town",
+    "paid": [
+      {
+        "number": "DP-3296",
+        "total": 152.0,
+        "status": "paid",
+        "paid_on": "2026-10-12"
+      }
+    ]
+  },
+  {
+    "name": "Meridian IT Services",
+    "code": "MIT",
+    "email": "billing@meridian-it.example",
+    "terms_days": 30,
+    "address": "Unit 7, Bridge Park, Harbor Town",
+    "paid": [
+      {
+        "number": "MIT-1066",
+        "total": 412.0,
+        "status": "paid",
+        "paid_on": "2026-10-08"
+      }
+    ]
+  },
+  {
+    "name": "Northwind Cleaning Co",
+    "code": "NW",
+    "email": "invoices@northwind-cleaning.example",
+    "terms_days": 14,
+    "address": "88 Mill Lane, Harbor Town",
+    "paid": [
+      {
+        "number": "NW-2231",
+        "total": 280.0,
+        "status": "paid",
+        "paid_on": "2026-10-14"
+      },
+      {
+        "number": "NW-2218",
+        "total": 140.0,
+        "status": "paid",
+        "paid_on": "2026-10-07"
+      }
+    ]
+  },
+  {
+    "name": "Tidewater Courier",
+    "code": "TC",
+    "email": "billing@tidewater-courier.example",
+    "terms_days": 14,
+    "address": "2 Station Yard, Harbor Town",
+    "paid": [
+      {
+        "number": "TC-0402",
+        "total": 58.3,
+        "status": "paid",
+        "paid_on": "2026-10-13"
+      }
+    ]
+  }
+]
