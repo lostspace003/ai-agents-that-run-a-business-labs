@@ -1,6 +1,6 @@
 # AI Agents That Run a Business: labs
 
-The hands-on lab for the AI Agents That Run a Business video series: Microsoft Foundry and Claude, in a small accounting firm.
+The hands-on labs for the AI Agents That Run a Business video series: Microsoft Foundry and Claude, in a small accounting firm.
 
 - **Videos:** [playlist on YouTube](https://www.youtube.com/playlist?list=PLD4zsYk02lZk)
 - **Full course on Udemy:** [AI agents that run a business](https://www.udemy.com/course/ai-agents-that-run-a-business-microsoft-foundry-claude/)
@@ -9,17 +9,23 @@ The hands-on lab for the AI Agents That Run a Business video series: Microsoft F
 ## Start here
 
 1. Select **Code**, then **Download ZIP**, and unpack it. The folder `harbor-agents` here is the `harbor-agents.zip` that the guide mentions.
-2. Follow the [lab guide](module-1/Module%201%20-%20Lab%20guide.pdf).
+2. Follow the [lab 1 guide](module-1/Module%201%20-%20Lab%20guide.pdf), then go on in order: each lab builds on the one before.
 
-## The lab
+## The labs
 
 | Lab | You build | Files |
 |---|---|---|
 | 1 | The room the agents work in: a Foundry project, a model, tracing, VS Code, and Harbor Accounting's inbox, invoices and overdue list | [Lab guide](module-1/Module%201%20-%20Lab%20guide.pdf), [harbor-agents](harbor-agents) |
+| 2 | The Triage agent in the Foundry portal: it labels 40 emails, drafts replies and shows its time and cost | [Lab guide](module-2/Module%202%20-%20Lab%20guide.pdf), [agents/triage](harbor-agents/agents/triage) |
+| 3 | The same agent as code: Agent Framework, a local server, and a hosted agent deployed from source | [Lab guide](module-3/Module%203%20-%20Lab%20guide.pdf), [agents/triage](harbor-agents/agents/triage) |
+| 4 | Tools via MCP: one server with six tools, on Azure Container Apps, used from Foundry, GitHub Copilot and Claude Code | [Lab guide](module-4/Module%204%20-%20Lab%20guide.pdf), [mcp](harbor-agents/mcp) |
+| 5 | The Invoice agent: 25 supplier PDFs read, checked, and approved, held or sent to Priya | [Lab guide](module-5/Module%205%20-%20Lab%20guide.pdf), [agents/invoice](harbor-agents/agents/invoice) |
 
 ## Good to know
 
-- `harbor-agents` holds what lab 1 uses: `data/` and `common/`. The guide also lists `agents/`, `mcp/`, `evals/` and others; they come with the full course.
+- `harbor-agents` holds what labs 1 to 5 use: `data/`, `common/`, `agents/triage`, `agents/invoice` and `mcp/`. The guides also mention `evals/`, `CODE-SPEC.md` and later modules; they come with the full course.
+- Where a guide says "create" a file, the finished file is already here: read it, or write your own and compare. Line numbers can differ by a few lines.
+- Lab 5, step 17: to answer as Priya, run `python -m agents.invoice.queue --for priya`.
 - Copy `.env.example` to `.env` and put your own values there. `.env` is never uploaded: `.gitignore` keeps it out.
 - Azure resources cost money while they exist. Delete the resource group when you finish.
 - Harbor Accounting, its clients and its suppliers are invented. Three invoices are wrong on purpose.

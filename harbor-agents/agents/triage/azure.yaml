@@ -1,0 +1,16 @@
+# The azd route to the same hosted agent (deploy.py is the Python route). azd ai agent init / azd deploy.
+name: harbor-triage-code
+services:
+  harbor-triage-code:
+    host: azure.ai.agent
+    project: .
+    kind: hosted
+    codeConfiguration:
+      runtime: python_3_13
+      entryPoint:
+        - python
+        - main.py
+      dependencyResolution: remote_build
+    env:
+      PYTHONNOUSERSITE: "1"
+      FOUNDRY_MODEL: gpt-5.4-mini

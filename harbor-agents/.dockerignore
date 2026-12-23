@@ -1,0 +1,11 @@
+.venv*/
+.env
+.git/
+**/__pycache__/
+out/
+build/
+data/out/
+slides/
+tests/
+evals/
+agents/

@@ -1,0 +1,4 @@
+agent-framework-foundry==1.16.0
+agent-framework-foundry-hosting==1.0.0b261015
+azure-identity==1.27.0
+python-dotenv==1.2.4

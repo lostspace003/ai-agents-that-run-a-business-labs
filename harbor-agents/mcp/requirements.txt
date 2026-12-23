@@ -1,0 +1,5 @@
+# Only what the server image needs (the repo's requirements.txt is for your laptop).
+mcp[cli]==1.30.0
+fastapi==0.162.0
+uvicorn==0.54.0
+python-dotenv==1.2.4
