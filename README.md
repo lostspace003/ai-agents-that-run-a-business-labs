@@ -21,6 +21,18 @@ The hands-on labs for the AI Agents That Run a Business video series: Microsoft 
 | 4 | Tools via MCP: one server with six tools, on Azure Container Apps, used from Foundry, GitHub Copilot and Claude Code | [Lab guide](module-4/Module%204%20-%20Lab%20guide.pdf), [mcp](harbor-agents/mcp) |
 | 5 | The Invoice agent: 25 supplier PDFs read, checked, and approved, held or sent to Priya | [Lab guide](module-5/Module%205%20-%20Lab%20guide.pdf), [agents/invoice](harbor-agents/agents/invoice) |
 
+## Which video goes with which lab
+
+The module video shows every lesson of the lab in order. [Modules 0 to 5 in one video](https://youtu.be/2SdSFNoCZVs).
+
+| Lab | Module video |
+|---|---|
+| 1 | [Module 1](https://youtu.be/6vZM6da12xA) |
+| 2 | [Module 2](https://youtu.be/E2z3gBhSJBg) |
+| 3 | [Module 3](https://youtu.be/IisZaJBgRGE) |
+| 4 | [Module 4](https://youtu.be/LnT19l6iXP0) |
+| 5 | [Module 5](https://youtu.be/nyE1WfjgVWw) |
+
 ## Good to know
 
 - `harbor-agents` holds what labs 1 to 5 use: `data/`, `common/`, `agents/triage`, `agents/invoice` and `mcp/`. The guides also mention `evals/`, `CODE-SPEC.md` and later modules; they come with the full course.
